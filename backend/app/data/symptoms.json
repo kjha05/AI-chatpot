@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "fever",
+    "name": "Fever",
+    "category": "general",
+    "description": "A rise in body temperature, usually a sign that the immune system is responding to an infection.",
+    "common_causes": ["Viral infections such as flu or common cold", "Bacterial infections", "Heat exhaustion", "Inflammatory conditions"],
+    "self_care": ["Drink fluids regularly", "Rest and dress lightly", "Measure temperature at the same time each day", "Use simple fever relief only as directed on the label"],
+    "urgent_signs": ["Fever above 39°C that does not respond to simple measures", "Fever with stiff neck, confusion or rash", "Fever lasting more than 3 days", "Any fever in a newborn"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "cough",
+    "name": "Cough",
+    "category": "respiratory",
+    "description": "A reflex that clears the airways; a cough can be dry or produce sputum, and short-lived coughs are very common.",
+    "common_causes": ["Viral respiratory infection", "Allergy or asthma", "Acid reflux", "Smoke or dust exposure"],
+    "self_care": ["Take warm fluids and rest", "Avoid smoke and dusty environments", "Use a humidifier if the air is dry"],
+    "urgent_signs": ["Coughing up blood", "Cough lasting more than 3 weeks", "Breathlessness or chest pain with cough", "Cough with high fever and weight loss"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "sore-throat",
+    "name": "Sore Throat",
+    "category": "respiratory",
+    "description": "Pain or scratchiness in the throat, most often caused by a viral infection.",
+    "common_causes": ["Viral upper respiratory infection", "Streptococcal throat infection", "Dry air or smoke irritation", "Acid reflux"],
+    "self_care": ["Sip warm fluids", "Gargle with warm salt water", "Rest the voice", "Avoid smoke"],
+    "urgent_signs": ["Difficulty swallowing saliva or breathing", "Drooling or muffled voice", "High fever with severe one-sided throat pain", "Neck swelling"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "shortness-of-breath",
+    "name": "Shortness of Breath",
+    "category": "respiratory",
+    "description": "The feeling of not getting enough air; it ranges from breathlessness on exertion to severe difficulty breathing at rest.",
+    "common_causes": ["Asthma or COPD", "Respiratory infection", "Anaemia", "Anxiety", "Heart or kidney problems"],
+    "self_care": ["Sit upright and stay calm", "Avoid exertion until assessed", "Follow a prescribed asthma action plan if you have one"],
+    "urgent_signs": ["Cannot speak a full sentence", "Blue lips or fingertips", "Chest pain with breathlessness", "Breathlessness at rest or rapidly worsening"],
+    "is_red_flag": true
+  },
+  {
+    "slug": "chest-pain",
+    "name": "Chest Pain",
+    "category": "cardiovascular",
+    "description": "Pain, pressure or tightness in the chest, which can have heart, lung, digestive or muscle causes.",
+    "common_causes": ["Muscle strain", "Acid reflux", "Anxiety", "Heart or lung conditions"],
+    "self_care": ["Do not ignore new or severe chest pain", "Stop activity and rest", "Seek urgent assessment"],
+    "urgent_signs": ["Crushing or pressure-like pain", "Pain spreading to arm, jaw or back", "Sweating, nausea or breathlessness with pain", "Pain lasting more than a few minutes"],
+    "is_red_flag": true
+  },
+  {
+    "slug": "palpitations",
+    "name": "Palpitations",
+    "category": "cardiovascular",
+    "description": "Awareness of the heartbeat as racing, fluttering, pounding or irregular.",
+    "common_causes": ["Stress or anxiety", "Caffeine or energy drinks", "Fever or dehydration", "Anaemia", "Heart rhythm conditions"],
+    "self_care": ["Reduce caffeine and alcohol", "Practise slow breathing", "Note when episodes happen and how long they last"],
+    "urgent_signs": ["Palpitations with chest pain or fainting", "Palpitations with breathlessness", "Very fast or irregular heartbeat that continues", "Palpitations in someone with known heart disease"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "headache",
+    "name": "Headache",
+    "category": "neurological",
+    "description": "Pain anywhere in the head or neck, ranging from mild tension headache to severe migraine or secondary causes.",
+    "common_causes": ["Tension or stress", "Migraine", "Dehydration or skipped meals", "Poor sleep", "Eye strain"],
+    "self_care": ["Rest in a quiet, dim room", "Drink water and eat regularly", "Apply a cool or warm compress", "Track triggers in a diary"],
+    "urgent_signs": ["Sudden worst-ever headache", "Headache with fever and neck stiffness", "Headache with weakness, confusion or vision loss", "Headache after a head injury"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "dizziness",
+    "name": "Dizziness or Light-headedness",
+    "category": "neurological",
+    "description": "A sensation of spinning, unsteadiness or feeling faint.",
+    "common_causes": ["Dehydration or low blood pressure on standing", "Inner ear problems", "Anaemia", "Low blood sugar", "Anxiety"],
+    "self_care": ["Sit or lie down immediately when dizzy", "Stand up slowly", "Stay hydrated", "Avoid driving while symptoms persist"],
+    "urgent_signs": ["Dizziness with fainting or chest pain", "Dizziness with slurred speech or weakness on one side", "Sudden severe vertigo with vomiting", "Dizziness after a head injury"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "one-sided-weakness",
+    "name": "Weakness on One Side",
+    "category": "neurological",
+    "description": "Sudden loss of strength or sensation in the face, arm or leg on one side of the body.",
+    "common_causes": ["Stroke or transient ischaemic attack", "Nerve compression", "Migraine with aura (less common)"],
+    "self_care": ["This symptom needs emergency assessment, not self-care"],
+    "urgent_signs": ["Face drooping", "Arm weakness", "Slurred speech", "Sudden loss of balance or vision"],
+    "is_red_flag": true
+  },
+  {
+    "slug": "abdominal-pain",
+    "name": "Abdominal Pain",
+    "category": "digestive",
+    "description": "Pain or cramping anywhere between the chest and pelvis, with many possible causes.",
+    "common_causes": ["Indigestion or gas", "Gastroenteritis", "Constipation", "Urinary infection", "Menstrual cramps"],
+    "self_care": ["Eat small, bland meals", "Stay hydrated", "Avoid alcohol and very fatty food", "Note the location and pattern of pain"],
+    "urgent_signs": ["Severe or worsening pain", "Pain with fever and vomiting", "Rigid or tender abdomen", "Blood in vomit or stool", "Pain during pregnancy"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "nausea-vomiting",
+    "name": "Nausea or Vomiting",
+    "category": "digestive",
+    "description": "The urge to vomit, or vomiting, often due to infection, food intolerance, medication or other conditions.",
+    "common_causes": ["Gastroenteritis", "Food poisoning", "Migraine", "Medication side effects", "Pregnancy"],
+    "self_care": ["Take small sips of oral rehydration solution", "Eat bland food when able", "Avoid strong smells", "Rest"],
+    "urgent_signs": ["Vomiting blood or coffee-ground material", "Unable to keep fluids down for more than 12 hours", "Signs of dehydration", "Vomiting with severe headache or abdominal pain"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "diarrhoea",
+    "name": "Diarrhoea",
+    "category": "digestive",
+    "description": "Loose or watery stools, usually caused by infection or dietary upset, with dehydration as the main risk.",
+    "common_causes": ["Viral or bacterial gastroenteritis", "Food poisoning", "Lactose intolerance", "Some medicines"],
+    "self_care": ["Drink oral rehydration solution frequently", "Continue eating as tolerated", "Wash hands carefully", "Avoid anti-diarrhoeal medicines if there is fever or blood in stool unless advised"],
+    "urgent_signs": ["Blood or mucus in stool", "Signs of dehydration such as very little urine", "High fever or severe abdominal pain", "Diarrhoea lasting more than 7 days"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "heartburn",
+    "name": "Heartburn",
+    "category": "digestive",
+    "description": "A burning feeling behind the breastbone, often after meals or when lying down.",
+    "common_causes": ["Acid reflux", "Large or late meals", "Alcohol or smoking", "Pregnancy", "Hiatus hernia"],
+    "self_care": ["Eat smaller meals", "Avoid lying down for 2–3 hours after eating", "Reduce alcohol and smoking", "Note trigger foods"],
+    "urgent_signs": ["Difficulty swallowing", "Vomiting blood or black stools", "Unexplained weight loss", "Chest pain with sweating or breathlessness"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "back-pain",
+    "name": "Back Pain",
+    "category": "musculoskeletal",
+    "description": "Pain in the lower or upper back, often related to posture, strain or disc problems.",
+    "common_causes": ["Muscle strain", "Poor posture or heavy lifting", "Disc-related pain", "Age-related changes"],
+    "self_care": ["Stay gently active", "Apply heat or cold as comfort allows", "Improve lifting technique", "Maintain a healthy weight"],
+    "urgent_signs": ["Loss of bladder or bowel control", "Numbness around the groin", "Progressive leg weakness", "Back pain with fever or after major trauma"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "joint-pain",
+    "name": "Joint Pain",
+    "category": "musculoskeletal",
+    "description": "Pain, swelling or stiffness in one or more joints.",
+    "common_causes": ["Strain or overuse", "Osteoarthritis", "Inflammatory arthritis", "Gout", "Injury"],
+    "self_care": ["Rest the joint temporarily", "Use cold packs for acute swelling", "Gentle movement as symptoms allow", "Protect the joint from further strain"],
+    "urgent_signs": ["Hot, red, swollen joint with fever", "Inability to bear weight after injury", "Rapidly spreading redness", "Severe pain with numbness"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "rash",
+    "name": "Skin Rash",
+    "category": "skin",
+    "description": "A change in skin colour or texture, such as redness, spots, bumps or scaling.",
+    "common_causes": ["Contact irritation or allergy", "Viral infection", "Eczema or psoriasis", "Heat rash", "Medication reaction"],
+    "self_care": ["Keep the area clean and dry", "Avoid scratching and harsh soaps", "Use a fragrance-free moisturiser", "Note any new medicines or products"],
+    "urgent_signs": ["Rash with fever or breathing difficulty", "Rash that does not fade when pressed (possible serious infection)", "Rapidly spreading redness", "Swelling of lips, tongue or throat"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "itching",
+    "name": "Itching",
+    "category": "skin",
+    "description": "An uncomfortable urge to scratch, which can be localised or widespread.",
+    "common_causes": ["Dry skin", "Allergy", "Insect bites", "Eczema", "Liver or kidney conditions in persistent cases"],
+    "self_care": ["Moisturise regularly", "Avoid hot showers", "Use mild, unperfumed products", "Keep nails short to reduce skin damage"],
+    "urgent_signs": ["Itching with yellowing of eyes or dark urine", "Widespread rash with fever", "Swelling of the face or throat", "Severe itching with breathlessness"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "painful-urination",
+    "name": "Painful Urination",
+    "category": "urinary",
+    "description": "Burning or stinging when passing urine, often a sign of urinary tract infection.",
+    "common_causes": ["Urinary tract infection", "Irritation from soaps or products", "Kidney stones", "Sexually transmitted infection"],
+    "self_care": ["Drink plenty of water", "Avoid scented products in the genital area", "Do not delay passing urine"],
+    "urgent_signs": ["Fever with back or side pain", "Blood in urine", "Vomiting or unable to pass urine", "Symptoms in pregnancy or in a young child"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "excessive-thirst",
+    "name": "Excessive Thirst",
+    "category": "endocrine",
+    "description": "Persistent unusual thirst, sometimes with frequent urination, which can relate to blood sugar or fluid balance.",
+    "common_causes": ["Dehydration", "High salt intake", "Diabetes", "Certain medicines", "Kidney conditions"],
+    "self_care": ["Drink water regularly through the day", "Reduce very salty foods and sugary drinks", "Note how often you urinate"],
+    "urgent_signs": ["Thirst with confusion or drowsiness", "Very high blood sugar readings", "Vomiting with inability to drink", "Rapid breathing"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "fatigue",
+    "name": "Fatigue",
+    "category": "general",
+    "description": "Persistent tiredness that is not relieved by rest and limits normal activity.",
+    "common_causes": ["Poor sleep", "Anaemia", "Underactive thyroid", "Stress or low mood", "Infection or chronic illness"],
+    "self_care": ["Keep a regular sleep schedule", "Stay physically active within comfort", "Eat regular balanced meals", "Review caffeine and screen time before bed"],
+    "urgent_signs": ["Fatigue with chest pain or breathlessness", "Fatigue with unintentional weight loss", "Fainting or severe weakness", "Fatigue with thoughts of self-harm"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "low-mood",
+    "name": "Low Mood",
+    "category": "mental_health",
+    "description": "Persistent sadness or loss of interest that affects daily life for two weeks or more.",
+    "common_causes": ["Depression", "Stressful life events", "Grief", "Chronic illness", "Some medicines or substances"],
+    "self_care": ["Talk to someone you trust", "Keep a gentle daily routine", "Stay connected with people", "Seek professional support early"],
+    "urgent_signs": ["Thoughts of suicide or self-harm", "Inability to care for yourself", "Hearing voices or losing touch with reality", "Substance use to cope"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "poor-sleep",
+    "name": "Poor Sleep",
+    "category": "mental_health",
+    "description": "Difficulty falling or staying asleep, or sleep that does not feel refreshing.",
+    "common_causes": ["Stress or anxiety", "Irregular schedule", "Caffeine or alcohol", "Screen use late at night", "Sleep apnoea"],
+    "self_care": ["Keep consistent sleep and wake times", "Avoid caffeine after midday", "Keep the bedroom dark and quiet", "Limit screens before bed"],
+    "urgent_signs": ["Falling asleep while driving", "Loud snoring with pauses in breathing", "Severe daytime sleepiness affecting safety", "Poor sleep with low mood or thoughts of self-harm"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "anxiety-feeling",
+    "name": "Anxiety or Panic",
+    "category": "mental_health",
+    "description": "Persistent worry, tension or sudden panic attacks with physical symptoms such as a fast heartbeat.",
+    "common_causes": ["Anxiety disorder", "Stressful events", "Excess caffeine", "Medical conditions such as thyroid problems", "Substance use"],
+    "self_care": ["Practise slow breathing", "Reduce caffeine and alcohol", "Keep regular sleep and activity", "Talk to a professional if it persists"],
+    "urgent_signs": ["Chest pain or breathlessness that could be medical", "Thoughts of self-harm", "Feeling unable to cope or care for yourself", "Panic with fainting"],
+    "is_red_flag": false
+  },
+  {
+    "slug": "weight-loss",
+    "name": "Unintentional Weight Loss",
+    "category": "general",
+    "description": "Losing weight without trying, which can be a sign of an underlying medical condition.",
+    "common_causes": ["Thyroid disease", "Diabetes", "Gastrointestinal conditions", "Tuberculosis or other infection", "Stress or depression"],
+    "self_care": ["Record weight changes and appetite", "Eat small frequent nutritious meals", "Book a medical review"],
+    "urgent_signs": ["Weight loss with coughing blood or night sweats", "Weight loss with severe abdominal pain", "Weight loss with inability to eat or drink", "Rapid loss over weeks"],
+    "is_red_flag": false
+  }
+]

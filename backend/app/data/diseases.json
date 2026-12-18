@@ -1,0 +1,393 @@
+[
+  {
+    "slug": "influenza",
+    "name": "Influenza (Seasonal Flu)",
+    "category": "Infectious diseases",
+    "summary": "A viral infection of the nose, throat and lungs that spreads easily and usually improves within one to two weeks.",
+    "overview": "Influenza is caused by influenza viruses and spreads mainly through droplets released when an infected person coughs or sneezes. Most people recover within a week to ten days, but older adults, pregnant women, young children, and people with chronic heart, lung or immune conditions are at higher risk of severe illness. Seasonal vaccination is the most effective way to reduce serious illness.",
+    "symptoms": [
+      "Sudden fever, often above 38°C",
+      "Dry cough and sore throat",
+      "Headache and muscle aches",
+      "Fatigue and chills",
+      "Runny or blocked nose"
+    ],
+    "risk_factors": [
+      "Age below 5 or above 65 years",
+      "Pregnancy",
+      "Chronic heart, lung, kidney or liver disease",
+      "Diabetes and obesity",
+      "Weakened immune system",
+      "Working or living in crowded settings"
+    ],
+    "prevention": [
+      "Annual influenza vaccination where recommended",
+      "Frequent hand washing with soap and water",
+      "Covering mouth and nose when coughing or sneezing",
+      "Staying home while feverish to avoid spreading infection",
+      "Ventilating indoor spaces"
+    ],
+    "treatment_info": "Most people need rest, fluids and simple fever relief. Antiviral medicines are sometimes prescribed for people at high risk or with severe illness, and work best when started early; only a clinician can decide whether they are appropriate. Antibiotics do not treat influenza because it is caused by a virus.",
+    "when_to_seek_care": [
+      "Difficulty breathing, chest pain or bluish lips",
+      "Fever that returns after improving, or lasts more than 3 days",
+      "Severe weakness, confusion or fainting",
+      "Signs of dehydration such as very little urine or dizziness on standing",
+      "Any fever in a newborn or young infant"
+    ],
+    "references": [
+      {"title": "Influenza (Seasonal) fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"},
+      {"title": "Seasonal Flu information", "publisher": "US Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/flu/"}
+    ]
+  },
+  {
+    "slug": "tuberculosis",
+    "name": "Tuberculosis (TB)",
+    "category": "Infectious diseases",
+    "summary": "A bacterial infection that usually affects the lungs and requires a full course of prescribed treatment to cure.",
+    "overview": "Tuberculosis is caused by Mycobacterium tuberculosis and spreads through the air when a person with lung TB coughs or sneezes. It can remain inactive (latent TB) for years. Active pulmonary TB commonly causes a cough lasting more than two weeks, fever, night sweats and weight loss. TB is curable with a complete course of antibiotics, and stopping treatment early can lead to drug-resistant disease.",
+    "symptoms": [
+      "Cough lasting more than two weeks",
+      "Coughing up blood or sputum",
+      "Fever and night sweats",
+      "Unexplained weight loss and appetite loss",
+      "Chest pain and fatigue"
+    ],
+    "risk_factors": [
+      "Close contact with a person who has active lung TB",
+      "Living with HIV or another condition that weakens immunity",
+      "Diabetes and malnutrition",
+      "Tobacco smoking",
+      "Overcrowded or poorly ventilated living conditions"
+    ],
+    "prevention": [
+      "BCG vaccination in infancy as recommended by national programmes",
+      "Early testing and treatment of active cases",
+      "Screening of close household contacts",
+      "Good ventilation and covering the mouth when coughing",
+      "Completing latent TB treatment when prescribed"
+    ],
+    "treatment_info": "TB is treated with a combination of antibiotics for several months, guided by national programmes such as India's National TB Elimination Programme. Treatment must be completed exactly as prescribed. Never start, stop or change TB medicines without clinical supervision, because incomplete treatment can cause drug resistance.",
+    "when_to_seek_care": [
+      "Cough for more than two weeks, especially with blood",
+      "Unexplained weight loss with night sweats",
+      "Severe breathlessness or chest pain",
+      "Confusion, severe headache or neck stiffness (possible TB meningitis)"
+    ],
+    "references": [
+      {"title": "Tuberculosis fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"},
+      {"title": "National TB Elimination Programme", "publisher": "Ministry of Health and Family Welfare, Government of India", "url": "https://tbcindia.mohfw.gov.in/"}
+    ]
+  },
+  {
+    "slug": "asthma",
+    "name": "Asthma",
+    "category": "Respiratory diseases",
+    "summary": "A long-term condition in which the airways narrow and swell, causing episodes of wheezing, cough and breathlessness.",
+    "overview": "Asthma affects the tubes that carry air into the lungs. During an attack the airway muscles tighten, the lining swells and mucus production increases, making breathing difficult. Symptoms often vary with seasons, exercise, allergens or infections. With correct inhaler technique and a written action plan, most people can control asthma and prevent attacks.",
+    "symptoms": [
+      "Wheezing or whistling sound while breathing",
+      "Shortness of breath, worse with exercise or at night",
+      "Chest tightness",
+      "Persistent dry cough, often worse at night"
+    ],
+    "risk_factors": [
+      "Family history of asthma or allergy",
+      "Eczema or allergic rhinitis",
+      "Tobacco smoke exposure, including second-hand smoke",
+      "Air pollution and occupational dust",
+      "Respiratory infections in early childhood"
+    ],
+    "prevention": [
+      "Avoid known triggers such as smoke, dust and strong fumes",
+      "Take preventer inhalers exactly as prescribed",
+      "Keep an asthma action plan and a reliever inhaler accessible",
+      "Get recommended vaccinations, including influenza",
+      "Attend regular reviews of inhaler technique and control"
+    ],
+    "treatment_info": "Asthma treatment usually combines a reliever inhaler for sudden symptoms with a preventer inhaler taken regularly to reduce inflammation. Only a clinician can choose and adjust these medicines. Do not stop a preventer inhaler because you feel well, and do not borrow someone else's inhaler.",
+    "when_to_seek_care": [
+      "Breathing is very fast or you cannot complete a sentence",
+      "Reliever inhaler is not helping or is needed more often than prescribed",
+      "Lips or fingertips look pale or bluish",
+      "Chest pain, drowsiness or confusion during an attack"
+    ],
+    "references": [
+      {"title": "Asthma fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/asthma"},
+      {"title": "Global Initiative for Asthma resources", "publisher": "GINA", "url": "https://ginasthma.org/"}
+    ]
+  },
+  {
+    "slug": "hypertension",
+    "name": "High Blood Pressure (Hypertension)",
+    "category": "Cardiovascular diseases",
+    "summary": "Persistently raised blood pressure that often has no symptoms but increases the risk of heart attack, stroke and kidney damage.",
+    "overview": "Blood pressure is the force of blood against artery walls. Hypertension is usually defined as readings consistently at or above 140/90 mmHg on repeated measurement, although thresholds can differ by guideline and setting. It is often called a silent condition because most people feel well. Untreated hypertension damages the heart, brain, kidneys and eyes over time, and it is a leading modifiable risk factor for stroke and heart disease.",
+    "symptoms": [
+      "Usually no symptoms",
+      "Headache or dizziness in some people, especially with very high readings",
+      "Blurred vision or nosebleeds in severe cases"
+    ],
+    "risk_factors": [
+      "Older age",
+      "Family history of hypertension",
+      "High salt intake and processed foods",
+      "Overweight and physical inactivity",
+      "Excess alcohol and tobacco use",
+      "Diabetes and kidney disease"
+    ],
+    "prevention": [
+      "Reduce added salt and salty packaged foods",
+      "Aim for regular moderate physical activity",
+      "Maintain a healthy body weight",
+      "Limit alcohol and avoid tobacco",
+      "Check blood pressure regularly, especially after age 30"
+    ],
+    "treatment_info": "Treatment combines lifestyle change with blood-pressure medicines when prescribed. Medicines usually need to be taken long term, and stopping them suddenly can be dangerous. Only a clinician can select or adjust antihypertensive medicines, and home readings should be recorded and shared at review appointments.",
+    "when_to_seek_care": [
+      "Reading above 180/120 mmHg, especially with headache, chest pain or breathlessness",
+      "Sudden weakness, slurred speech or facial droop",
+      "Chest pain or severe shortness of breath",
+      "Blurred vision or severe headache with very high readings"
+    ],
+    "references": [
+      {"title": "Hypertension fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"},
+      {"title": "High Blood Pressure information", "publisher": "US Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/high-blood-pressure/"}
+    ]
+  },
+  {
+    "slug": "type-2-diabetes",
+    "name": "Type 2 Diabetes",
+    "category": "Endocrine disorders",
+    "summary": "A long-term condition in which blood glucose stays too high because the body does not use insulin effectively.",
+    "overview": "In type 2 diabetes the body becomes resistant to insulin and gradually produces less of it, so glucose builds up in the blood. It often develops slowly and may be found on a routine test. Long-term high glucose can damage blood vessels, nerves, kidneys and eyes. Healthy eating, activity, weight management and prescribed medicines all help to keep glucose in a safer range.",
+    "symptoms": [
+      "Increased thirst and frequent urination",
+      "Tiredness and blurred vision",
+      "Slow-healing wounds",
+      "Recurrent infections",
+      "Unexplained weight loss in some people"
+    ],
+    "risk_factors": [
+      "Family history of diabetes",
+      "Overweight, especially around the abdomen",
+      "Physical inactivity",
+      "Age above 40 years (earlier in some populations)",
+      "History of gestational diabetes",
+      "Polycystic ovary syndrome"
+    ],
+    "prevention": [
+      "Regular physical activity",
+      "Balanced meals with fibre and limited added sugar",
+      "Maintaining a healthy weight",
+      "Routine screening when risk factors are present",
+      "Blood pressure and cholesterol control"
+    ],
+    "treatment_info": "Management includes nutrition, activity and, for many people, tablets or insulin. Regular monitoring of glucose, blood pressure, kidneys, eyes and feet is part of good care. Do not change or stop diabetes medicines on your own, and seek advice quickly if you cannot eat or drink normally while taking them.",
+    "when_to_seek_care": [
+      "Very high glucose with vomiting, abdominal pain or deep rapid breathing",
+      "Confusion, drowsiness or fainting (possible very low glucose)",
+      "A foot wound, ulcer or infection that is not healing",
+      "Sudden vision change or chest pain"
+    ],
+    "references": [
+      {"title": "Diabetes fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"},
+      {"title": "Diabetes information", "publisher": "US Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/diabetes/"}
+    ]
+  },
+  {
+    "slug": "migraine",
+    "name": "Migraine",
+    "category": "Neurological conditions",
+    "summary": "A recurring headache disorder with throbbing pain, often on one side, sometimes with nausea and sensitivity to light.",
+    "overview": "Migraine is a common neurological condition. Attacks usually last hours to a few days and are often disabling. Some people notice warning signs such as visual changes (aura) shortly before the headache. Triggers vary between individuals and may include missed meals, poor sleep, stress, hormonal changes and certain foods or dehydration.",
+    "symptoms": [
+      "Throbbing or pulsating headache, often one-sided",
+      "Nausea or vomiting",
+      "Sensitivity to light and sound",
+      "Worsening with routine physical activity",
+      "Visual disturbances before the headache in some people"
+    ],
+    "risk_factors": [
+      "Family history of migraine",
+      "Irregular sleep and skipped meals",
+      "Stress and hormonal changes",
+      "Dehydration",
+      "Certain specific personal triggers"
+    ],
+    "prevention": [
+      "Keep regular meals, sleep and hydration",
+      "Keep a headache diary to identify personal triggers",
+      "Manage stress with relaxation or paced activity",
+      "Discuss preventive treatment with a clinician if attacks are frequent"
+    ],
+    "treatment_info": "Some people benefit from simple pain relief taken early in an attack, and others need prescription migraine-specific medicines or preventive treatment for frequent attacks. Overusing painkillers can itself cause daily headache, so usage should be discussed with a clinician. MediGuard AI cannot recommend a specific medicine or dose.",
+    "when_to_seek_care": [
+      "Sudden, severe 'worst ever' headache",
+      "Headache with fever, neck stiffness, confusion or weakness",
+      "New headache after a head injury",
+      "Headache that is new after age 50 or progressively worsening",
+      "Visual loss or persistent neurological symptoms"
+    ],
+    "references": [
+      {"title": "Headache disorders fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"},
+      {"title": "Migraine information page", "publisher": "US National Institute of Neurological Disorders and Stroke", "url": "https://www.ninds.nih.gov/health-information/disorders/migraine"}
+    ]
+  },
+  {
+    "slug": "gerd",
+    "name": "Gastro-oesophageal Reflux (Acid Reflux)",
+    "category": "Digestive conditions",
+    "summary": "Stomach acid flowing back into the food pipe causes heartburn and sometimes a sour taste or cough.",
+    "overview": "In gastro-oesophageal reflux disease (GERD), stomach contents move back into the oesophagus because the valve at the bottom of the food pipe does not close properly. This causes a burning sensation behind the breastbone, often after meals or when lying down. Lifestyle changes and, for some people, acid-reducing medicines control symptoms well.",
+    "symptoms": [
+      "Heartburn behind the breastbone after eating",
+      "Sour taste or acid regurgitation",
+      "Persistent dry cough or hoarseness",
+      "Discomfort when lying down or bending",
+      "Feeling of a lump in the throat"
+    ],
+    "risk_factors": [
+      "Overweight",
+      "Large late-evening meals",
+      "Alcohol and tobacco use",
+      "Hiatus hernia",
+      "Pregnancy"
+    ],
+    "prevention": [
+      "Avoid large meals close to bedtime",
+      "Reduce alcohol and stop smoking",
+      "Raise the head of the bed if night symptoms occur",
+      "Maintain a healthy weight",
+      "Identify and limit personal trigger foods"
+    ],
+    "treatment_info": "Treatment may include lifestyle measures and acid-reducing medicines such as proton-pump inhibitors, which should be used as directed by a clinician. Persistent reflux needs medical review, and long-term use of any medicine should be reviewed periodically. Do not self-prescribe doses or stop prescribed treatment without advice.",
+    "when_to_seek_care": [
+      "Difficulty or pain when swallowing",
+      "Vomiting blood or black tarry stools",
+      "Unexplained weight loss",
+      "Chest pain with sweating or breathlessness (rule out a heart problem)",
+      "Symptoms not controlled despite treatment"
+    ],
+    "references": [
+      {"title": "Acid Reflux (GER & GERD) in Adults", "publisher": "US National Institute of Diabetes and Digestive and Kidney Diseases", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults"}
+    ]
+  },
+  {
+    "slug": "iron-deficiency-anaemia",
+    "name": "Iron Deficiency Anaemia",
+    "category": "Nutritional deficiencies",
+    "summary": "Low red blood cell production caused by insufficient iron, leading to tiredness, breathlessness and paleness.",
+    "overview": "Iron is needed to make haemoglobin, the protein that carries oxygen in red blood cells. When iron stores fall, haemoglobin drops and tissues receive less oxygen. Common causes include low dietary iron, blood loss (including heavy periods or gut bleeding), pregnancy and poor absorption. Iron deficiency is common worldwide and is diagnosed with blood tests.",
+    "symptoms": [
+      "Tiredness and reduced exercise tolerance",
+      "Shortness of breath on exertion",
+      "Pale skin, lips or inner eyelids",
+      "Dizziness or headache",
+      "Brittle nails or unusual cravings in some people"
+    ],
+    "risk_factors": [
+      "Low intake of iron-rich foods",
+      "Heavy menstrual bleeding",
+      "Pregnancy",
+      "Vegetarian or vegan diets without adequate iron sources",
+      "Gastrointestinal bleeding or malabsorption",
+      "Chronic kidney disease"
+    ],
+    "prevention": [
+      "Include iron-rich foods such as legumes, leafy greens, meat and fortified cereals",
+      "Combine plant iron sources with vitamin C",
+      "Treat the underlying cause of blood loss",
+      "Take prescribed supplements as directed and review them"
+    ],
+    "treatment_info": "Treatment usually involves treating the cause of the deficiency and taking prescribed iron supplements, which are often continued for months to rebuild stores. Iron supplements can cause constipation and dark stools. Only a clinician can decide the right product, dose and duration after blood tests.",
+    "when_to_seek_care": [
+      "Breathlessness at rest or chest pain",
+      "A very fast heart rate or fainting",
+      "Black, tarry stools or blood in stool",
+      "Severe exhaustion that is worsening rapidly"
+    ],
+    "references": [
+      {"title": "Anaemia fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"},
+      {"title": "Anaemia information", "publisher": "US National Heart, Lung, and Blood Institute", "url": "https://www.nhlbi.nih.gov/health/anemia"}
+    ]
+  },
+  {
+    "slug": "acne-vulgaris",
+    "name": "Acne",
+    "category": "Skin conditions",
+    "summary": "A common skin condition where hair follicles become blocked with oil and dead skin, causing pimples and spots.",
+    "overview": "Acne most often affects the face, chest and back during adolescence and early adulthood, but can occur at any age. Hormonal changes increase oil production, and blocked follicles can become inflamed. It is not caused by poor hygiene. Most acne improves with consistent skin care and, when needed, prescribed treatment.",
+    "symptoms": [
+      "Blackheads and whiteheads",
+      "Red or tender bumps (papules and pustules)",
+      "Deep painful lumps in more severe cases",
+      "Scarring or dark marks after healing"
+    ],
+    "risk_factors": [
+      "Adolescence and hormonal changes",
+      "Family history of acne",
+      "Some hormonal conditions such as polycystic ovary syndrome",
+      "Certain medications, including some steroids",
+      "Cosmetics that block pores"
+    ],
+    "prevention": [
+      "Wash the face gently twice daily with a mild cleanser",
+      "Use non-comedogenic skin products",
+      "Do not pick or squeeze spots",
+      "Avoid harsh scrubbing",
+      "Be patient: treatments usually take weeks to work"
+    ],
+    "treatment_info": "Treatment ranges from topical preparations to oral medicines for severe acne, chosen by a clinician. Some treatments need monitoring and many are unsafe in pregnancy. Never start or combine acne treatments without medical advice, and do not stop a prescribed course early.",
+    "when_to_seek_care": [
+      "Painful deep nodules or widespread scarring",
+      "Acne that is significantly affecting mood or daily life",
+      "Sudden severe acne with fever (rare, needs urgent review)",
+      "Acne in a newborn or a sudden worsening after a new medicine"
+    ],
+    "references": [
+      {"title": "Acne", "publisher": "US National Institute of Arthritis and Musculoskeletal and Skin Diseases", "url": "https://www.niams.nih.gov/health-topics/acne"}
+    ]
+  },
+  {
+    "slug": "generalised-anxiety-disorder",
+    "name": "Generalised Anxiety (Mental Wellbeing)",
+    "category": "Mental wellness education",
+    "summary": "Persistent, difficult-to-control worry that affects sleep, concentration and daily life for weeks or months.",
+    "overview": "Generalised anxiety disorder involves excessive worry about many everyday areas of life, present more days than not over a period of months. It can cause physical symptoms such as muscle tension, a fast heartbeat and poor sleep. Anxiety is common and treatable through talking therapies, lifestyle support and, when appropriate, medication. Seeking help early usually improves outcomes.",
+    "symptoms": [
+      "Persistent worry that is hard to control",
+      "Restlessness or feeling on edge",
+      "Muscle tension and headaches",
+      "Poor concentration and irritability",
+      "Sleep difficulty and fatigue",
+      "Fast heartbeat, sweating or stomach upset"
+    ],
+    "risk_factors": [
+      "Family history of anxiety or depression",
+      "Ongoing stress, trauma or bereavement",
+      "Chronic physical illness",
+      "Excess caffeine or certain substances",
+      "Other mental health conditions"
+    ],
+    "prevention": [
+      "Regular sleep and physical activity",
+      "Limiting caffeine and alcohol",
+      "Structured relaxation or breathing practice",
+      "Talking to someone early when worry becomes persistent",
+      "Seeking professional support rather than waiting for Crisis point"
+    ],
+    "treatment_info": "Evidence-based treatments include cognitive behavioural therapy and, in some cases, medication prescribed and reviewed by a clinician. Support groups and self-help can complement treatment. Never start or stop psychotropic medication without clinical guidance, and do not use alcohol to manage anxiety.",
+    "when_to_seek_care": [
+      "Anxiety that interferes with work, study or relationships",
+      "Panic attacks that are frequent or frightening",
+      "Thoughts of self-harm or suicide — seek emergency help immediately",
+      "Physical symptoms such as chest pain that could be medical",
+      "Substance use to cope with anxiety"
+    ],
+    "references": [
+      {"title": "Mental health fact sheet", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"},
+      {"title": "Tele-MANAS National Mental Health Programme", "publisher": "National Institute of Mental Health and Neurosciences, India", "url": "https://telemanas.mohfw.gov.in/"}
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "haemoglobin": {
+    "term": "Haemoglobin (Hb)",
+    "definition": "The protein in red blood cells that carries oxygen around the body. Low values can suggest anaemia, but interpretation depends on age, sex, pregnancy and the range printed on your report."
+  },
+  "hemoglobin": {
+    "term": "Haemoglobin (Hb)",
+    "definition": "The protein in red blood cells that carries oxygen around the body. Low values can suggest anaemia, but interpretation depends on age, sex, pregnancy and the range printed on your report."
+  },
+  "wbc": {
+    "term": "White blood cell count (WBC)",
+    "definition": "The number of infection-fighting white cells in the blood. Values can rise with infection or inflammation and fall with some medicines or bone-marrow conditions. Reference ranges differ between laboratories."
+  },
+  "platelet": {
+    "term": "Platelet count",
+    "definition": "Platelets help blood to clot. Very low counts can increase bleeding risk. Causes include infections, medicines and immune conditions, and the result must be interpreted with the printed range and clinical context."
+  },
+  "fasting glucose": {
+    "term": "Fasting plasma glucose",
+    "definition": "Blood sugar measured after at least eight hours without eating. It is used in screening for diabetes, but diagnosis requires confirmation with the laboratory's criteria and a clinician's assessment."
+  },
+  "hba1c": {
+    "term": "HbA1c",
+    "definition": "A measure of average blood glucose over roughly the previous two to three months. It is used to monitor diabetes and, in some settings, to help diagnose it. Target values are individualised by a clinician."
+  },
+  "ldl": {
+    "term": "LDL cholesterol",
+    "definition": "Low-density lipoprotein cholesterol, often called 'bad' cholesterol because higher levels are associated with plaque build-up in arteries. Targets depend on overall cardiovascular risk."
+  },
+  "hdl": {
+    "term": "HDL cholesterol",
+    "definition": "High-density lipoprotein cholesterol, often called 'good' cholesterol because it helps transport cholesterol away from arteries. Lower levels are associated with higher cardiovascular risk."
+  },
+  "triglycerides": {
+    "term": "Triglycerides",
+    "definition": "A type of fat in the blood. Levels rise with high sugar intake, alcohol and uncontrolled diabetes, and are usually interpreted with the printed reference range."
+  },
+  "creatinine": {
+    "term": "Creatinine",
+    "definition": "A waste product filtered by the kidneys. Raised levels can indicate reduced kidney function, but muscle mass, hydration and medicines affect the result."
+  },
+  "egfr": {
+    "term": "eGFR",
+    "definition": "Estimated glomerular filtration rate, an estimate of how well the kidneys filter blood. It is calculated from creatinine and other factors and is not a diagnosis on its own."
+  },
+  "alt": {
+    "term": "ALT (alanine aminotransferase)",
+    "definition": "A liver enzyme. Raised levels can suggest liver cell irritation from infection, alcohol, medicines or fatty liver. Mild elevations are common and need clinical interpretation."
+  },
+  "ast": {
+    "term": "AST (aspartate aminotransferase)",
+    "definition": "An enzyme found in the liver, heart and muscles. It is interpreted together with ALT and other tests rather than in isolation."
+  },
+  "tsh": {
+    "term": "TSH (thyroid-stimulating hormone)",
+    "definition": "A pituitary hormone that controls thyroid activity. High TSH can suggest an underactive thyroid and low TSH an overactive one, but results depend on the laboratory range and clinical context."
+  },
+  "vitamin d": {
+    "term": "Vitamin D (25-OH)",
+    "definition": "A measure of vitamin D stores, important for bone and muscle health. Deficiency is common and treatment should be guided by a clinician; high-dose self-treatment can be harmful."
+  },
+  "vitamin b12": {
+    "term": "Vitamin B12",
+    "definition": "A vitamin needed for nerve function and red blood cell production. Low levels can cause tiredness and tingling, and are more common in strict vegetarian diets and with some gut conditions."
+  },
+  "ferritin": {
+    "term": "Ferritin",
+    "definition": "A protein that reflects iron stores. Low ferritin usually indicates iron deficiency, while ferritin can also rise with inflammation, so it is read alongside other tests."
+  },
+  "crp": {
+    "term": "C-reactive protein (CRP)",
+    "definition": "A marker of inflammation that can rise with infection or inflammatory conditions. It is non-specific and does not identify the cause by itself."
+  },
+  "esr": {
+    "term": "ESR (erythrocyte sedimentation rate)",
+    "definition": "A general marker of inflammation. It changes slowly and is interpreted with symptoms and other tests, not as a diagnosis."
+  },
+  "bilirubin": {
+    "term": "Bilirubin",
+    "definition": "A yellow pigment produced when red blood cells break down. High levels can cause jaundice and may relate to liver, bile-duct or blood conditions."
+  },
+  "sodium": {
+    "term": "Sodium",
+    "definition": "The main salt in body fluid, important for nerve and muscle function. Abnormal values can relate to hydration, kidney disease or medicines and need clinical review."
+  },
+  "potassium": {
+    "term": "Potassium",
+    "definition": "A mineral critical for heart and muscle function. Both low and high values can be serious and are often related to kidney function or medicines."
+  },
+  "blood pressure": {
+    "term": "Blood pressure",
+    "definition": "The force of blood against artery walls, written as systolic over diastolic (for example 120/80 mmHg). One reading is not a diagnosis; repeated measurements are needed."
+  },
+  "reference range": {
+    "term": "Reference range",
+    "definition": "The interval of values typically seen in healthy people for a given laboratory test. Ranges vary by laboratory, method, age and sex, so always use the range printed on your own report."
+  }
+}

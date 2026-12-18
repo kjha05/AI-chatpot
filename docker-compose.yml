@@ -1,0 +1,69 @@
+# MediGuard AI — PostgreSQL + pgvector, FastAPI backend and nginx-served frontend.
+#
+#   cp .env.example .env      # then edit SECRET_KEY and credentials
+#   docker compose up --build
+#   open http://localhost:8080
+#
+# The backend seeds curated content and the first administrator on startup when
+# SEED_DEMO_DATA=true, then indexes embeddings with the configured AI provider.
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-mediguard}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mediguard_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-mediguard}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mediguard} -d ${POSTGRES_DB:-mediguard}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # Expose only for local inspection; the app talks over the compose network.
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY in .env}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mediguard}:${POSTGRES_PASSWORD:-mediguard_dev_password}@db:5432/${POSTGRES_DB:-mediguard}
+      CORS_ORIGINS: ${CORS_ORIGINS:-["http://localhost:8080","http://127.0.0.1:8080"]}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@mediguard.dev}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      AI_MODE: ${AI_MODE:-auto}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.0-flash}
+      GEMINI_EMBEDDING_MODEL: ${GEMINI_EMBEDDING_MODEL:-text-embedding-004}
+      ALLOW_OFFLINE_AI_IN_PRODUCTION: ${ALLOW_OFFLINE_AI_IN_PRODUCTION:-false}
+      OCR_ENABLED: ${OCR_ENABLED:-true}
+      UPLOAD_DIR: /app/storage/documents
+    volumes:
+      - uploads:/app/storage/documents
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ""
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+
+volumes:
+  db_data:
+  uploads:
